@@ -1,1 +1,1 @@
-Welcome to the miniRT wiki!
+[振り返り](https://github.com/rinonaito/miniRT/wiki/%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8A)
